@@ -47,11 +47,14 @@ name: Maxwell Troy Milton King, chosen because searching for it returned
 nothing at all. The initials, mtmk, have been my username ever since, or
 _mtmk where even that was taken, as on X.
 
-## How this site is made
+## How I work
 
-I write these posts with help from Claude, an AI assistant, which helps
-draft and edit them. I decide what goes in and check it. It also helped
-build the site itself. The opinions and any mistakes are mine.
+These days I write most of my code with AI coding tools, so I spend
+more time reviewing code than typing it.
+
+This site is no different. Claude, Anthropic's AI assistant, helps
+draft and edit the posts, and it built the site itself. I decide what
+goes in and check it. The opinions and any mistakes are mine.
 
 ## Elsewhere
 
